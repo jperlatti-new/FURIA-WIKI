@@ -1,0 +1,371 @@
+[
+{
+    "imagem":"Furia_Esports_logo.png",
+    "nome":{
+        "pt":"Time",
+        "en":"Team"
+    },
+    "descriçao":{
+        "pt":"O time atual da FURIA é composto por FalleN, yuurih, KSCERATO, YEKINDAR, molodoy, e sidde é o treinador.",
+        "en":"FURIA's current team is composed of FalleN, yuurih, KSCERATO, YEKINDAR, molodoy, and sidde is the coach."
+    },
+    "link":"https://www.hltv.org/team/8297/furia",
+    "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+    }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Campeonatos Ganhos",
+        "en":"Championships Won"
+   },
+   "descriçao":{
+        "pt":"Campeonatos vencidos pela equipe são IEM Chengdu 2025, Thunderpick World Championship 2025 e BLAST Rivals 2025 Season 2.",
+        "en":"Championships won by the team are IEM Chengdu 2025, Thunderpick World Championship 2025, and BLAST Rivals 2025 Season 2."
+   },
+   "link":"https://www.hltv.org/events/7908/blast-rivals-2025-season-2",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Próximas Partidas",
+        "en":"Upcoming Matches"
+   },
+   "descriçao":{
+        "pt":"Próximas partidas da FURIA.",
+        "en":"FURIA's upcoming matches."
+   },
+   "link":"https://www.hltv.org/matches?team=8297",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Resultados",
+        "en":"Results"
+   },
+   "descriçao":{
+        "pt":"Resultados das últimas partidas.",
+        "en":"Results of the latest matches."
+   },
+   "link":"https://www.hltv.org/results?team=8297",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Estatísticas",
+        "en":"Statistics"
+   },
+   "descriçao":{
+        "pt":"Estatísticas detalhadas da equipe.",
+        "en":"Detailed team statistics."
+   },
+   "link":"https://www.hltv.org/stats/teams/8297/furia",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+}
+,
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Ranking Mundial",
+        "en":"World Ranking"
+   },
+   "descriçao":{
+        "pt":"Posição atual da Furia no ranking mundial da HLTV e no ranking da Valve.",
+        "en":"FURIA's current position in the HLTV world ranking and the Valve ranking."
+   },
+   "link":"https://www.hltv.org/ranking/teams",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Jogador: FalleN",
+        "en":"Player: FalleN"
+   },
+   "descriçao":{
+        "pt":"A história de FalleN, um dos maiores jogadores de Counter-Strike, começou em 2003 quando, aos 12 anos, ele conheceu o jogo através de seus irmãos. Ele se profissionalizou em 2005 e se destacou nos campeonatos de Counter-Strike 1.6, como o World Cyber Games (WCG), onde conquistou seu primeiro grande título em 2009 com o time Fire Gamers. Com o declínio do CS 1.6, ele criou a Games Academy em 2011 e, com a ascensão do CS:GO, migrou para o novo jogo em 2013. A sua carreira no CS:GO foi marcada pela fundação da equipe Luminosity Gaming, que o levou a conquistar o MLG Major Championship Columbus em 2016, o primeiro major de uma equipe brasileira. A transição para a SK Gaming resultou na conquista do segundo major, o ESL One Cologne 2016, solidificando sua posição como lenda do esporte eletrônico.",
+        "en":"FalleN's story, one of the greatest Counter-Strike players, began in 2003 when, at age 12, he was introduced to the game by his brothers. He turned professional in 2005 and stood out in Counter-Strike 1.6 championships, such as the World Cyber Games (WCG), where he won his first major title in 2009 with the Fire Gamers team. With the decline of CS 1.6, he created the Games Academy in 2011 and, with the rise of CS:GO, he migrated to the new game in 2013. His CS:GO career was marked by the founding of the Luminosity Gaming team, which led him to win the MLG Major Championship Columbus in 2016, the first major for a Brazilian team. The transition to SK Gaming resulted in winning the second major, ESL One Cologne 2016, solidifying his position as an esports legend."
+   },
+   "link":"https://www.hltv.org/stats/players/2023/fallen",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Jogador: yuurih",
+        "en":"Player: yuurih"
+   },
+   "descriçao":{
+        "pt":"Yuri yuurih Boian é um jogador profissional brasileiro de Counter-Strike, destaque da equipe FURIA desde 2017. Sua trajetória começou cedo, com passagens por equipes como INTZ e Keyd, até alcançar reconhecimento internacional na FURIA. Sua carreira é marcada por consistência, com uma mira forte e grande noção de jogo, que o levaram a ser um dos melhores jogadores do mundo, como indicado pelo ranking da HLTV em 2020.",
+        "en":"Yuri 'yuurih' Boian is a Brazilian professional Counter-Strike player, a standout for the FURIA team since 2017. His journey began early, with stints at teams like INTZ and Keyd, until he achieved international recognition with FURIA. His career is marked by consistency, strong aim, and great game sense, which led him to be one of the best players in the world, as indicated by the HLTV ranking in 2020."
+   },
+   "link":"https://www.hltv.org/stats/players/12553/yuurih",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Jogador: KSCERATO",
+        "en":"Player: KSCERATO"
+   },
+   "descriçao":{
+        "pt":"Kaike kscerato Silva Cerato começou a jogar Counter-Strike aos 8 anos, inspirado pelo irmão mais velho, e entrou no cenário competitivo em 2010. Ele conciliava o jogo com estudos e trabalho técnico em eletrotécnica, chegando a se destacar em campeonatos de diversão e a integrar a equipe da FURIA. Hoje, é um dos jogadores mais reconhecidos do Brasil, reconhecido pelo seu talento, consistência e por ter alcançado o topo do CS2, conquistando múltiplos títulos internacionais e sendo eleito o melhor jogador do Brasil em 2021, 2022 e 2023 pelo Prêmio eSports Brasil.",
+        "en":"Kaike 'kscerato' Silva Cerato started playing Counter-Strike at age 8, inspired by his older brother, and entered the competitive scene in 2010. He balanced the game with studies and technical work in electrotechnics, eventually standing out in for-fun tournaments and joining the FURIA team. Today, he is one of Brazil's most recognized players, known for his talent, consistency, and for reaching the top of CS2, winning multiple international titles and being named the best player in Brazil in 2021, 2022, and 2023 by the Prêmio eSports Brasil."
+   },
+   "link":"https://www.hltv.org/stats/players/15631/kscerato",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Jogador: YEKINDAR",
+        "en":"Player: YEKINDAR"
+   },
+   "descriçao":{
+        "pt":"Mareks “YEKINDAR” Gaļinskis é um jogador de CS2 da Letônia, conhecido por seu estilo agressivo e inteligência de jogo, que ganhou destaque ao ingressar na Virtus.pro em 2020. Após passagens pela Team Liquid e por outras equipes, ele se juntou à FURIA como reforço em 2025, inicialmente como stand-in. YEKINDAR atuou em várias equipes antes de chegar à FURIA, incluindo FORZE, pro100, e a equipe que o projetou internacionalmente, a Virtus.pro.YEKINDAR é um jogador completo, que combina agressividade e inteligência, e é visto como um dos talentos mais promissores da cena do CS2. Sua chegada à FURIA é vista como um grande passo para a equipe, que agora conta com um jogador experiente e com potencial para fazer a diferença em torneios de alto nível.",
+        "en":"Mareks 'YEKINDAR' Gaļinskis is a Latvian CS2 player known for his aggressive style and game intelligence, who gained prominence upon joining Virtus.pro in 2020. After stints with Team Liquid and other teams, he joined FURIA as a reinforcement in 2025, initially as a stand-in. YEKINDAR played for several teams before arriving at FURIA, including FORZE, pro100, and the team that launched him internationally, Virtus.pro. YEKINDAR is a complete player who combines aggression and intelligence and is seen as one of the most promising talents in the CS2 scene. His arrival at FURIA is seen as a major step for the team, which now has an experienced player with the potential to make a difference in high-level tournaments."
+   },
+   "link":"https://www.hltv.org/stats/players/13915/yekindar",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Jogador: molodoy",
+        "en":"Player: molodoy"
+   },
+   "descriçao":{
+        "pt":"Molodoy é um jogador profissional de CS2, nascido no Cazaquistão e com nome verdadeiro Danil Golubenko. Sua ascensão foi meteórica, passando por equipes como ALLINNERS e AMKAL antes de ser contratado pela FURIA em abril de 2025, um marco na internacionalização da equipe brasileira. Ele se destaca como um AWP (sniper) com um desempenho impressionante, mesmo jogando com um ping mais alto em algumas de suas primeiras experiências, e já foi considerado um dos melhores jogadores de alguns torneios importantes, como a IEM Cologne 2025.",
+        "en":"Molodoy is a professional CS2 player, born in Kazakhstan with the real name Danil Golubenko. His rise was meteoric, passing through teams like ALLINNERS and AMKAL before being signed by FURIA in April 2025, a milestone in the Brazilian team's internationalization. He stands out as an AWP (sniper) with impressive performance, even while playing with higher ping in some of his early experiences, and has already been considered one of the best players in major tournaments, such as IEM Cologne 2025."
+   },
+   "link":"https://www.hltv.org/player/24144/molodoy",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Técnico: sidde",
+        "en":"Coach: sidde"
+   },
+   "descriçao":{
+        "pt":"Sidnei sidde Macedo é um coach brasileiro de Counter-Strike que iniciou sua carreira em 2019 e tem passagens por equipes como Redemption POA, Liberty e ODDIK antes de chegar à FURIA, onde atua atualmente. Ele se destacou por se tornar um coach do Tier-S (o mais alto nível competitivo) sem ter tido uma carreira profissional como jogador. Sidde também produziu conteúdo para o YouTube, compartilhando seu conhecimento do jogo para ajudar colegas de faculdade, um trabalho que se profissionalizou com a ajuda de amigos.",
+        "en":"Sidnei 'sidde' Macedo is a Brazilian Counter-Strike coach who began his career in 2019 and has had stints with teams like Redemption POA, Liberty, and ODDIK before joining FURIA, where he currently works. He stood out for becoming a Tier-S coach (the highest competitive level) without having had a professional playing career. Sidde also produced content for YouTube, sharing his game knowledge to help college colleagues, a venture that became professional with the help of friends."
+   },
+   "link":"https://www.hltv.org/coach/24267/sidde",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Furia Feminina",
+        "en":"Furia Female"
+   },
+   "descriçao":{
+        "pt":"Conheça o time feminino de CS da Furia.",
+        "en":"Meet Furia's female CS team."
+   },
+   "link":"https://www.hltv.org/team/10976/furia-fe",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Site Oficial",
+        "en":"Official Site"
+   },
+   "descriçao":{
+        "pt":"Website oficial da organização Furia.",
+        "en":"Official website of the Furia organization."
+   },
+   "link":"https://furia.gg/",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Twitter / X",
+        "en":"Twitter / X"
+   },
+   "descriçao":{
+        "pt":"Siga a Furia no Twitter para notícias em tempo real.",
+        "en":"Follow Furia on Twitter for real-time news."
+   },
+   "link":"https://twitter.com/furia",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Instagram",
+        "en":"Instagram"
+   },
+   "descriçao":{
+        "pt":"Fotos e bastidores da equipe no Instagram.",
+        "en":"Photos and behind-the-scenes of the team on Instagram."
+   },
+   "link":"https://www.instagram.com/furia.cs2/",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Canal na Twitch",
+        "en":"Twitch Channel"
+   },
+   "descriçao":{
+        "pt":"Transmissões ao vivo e conteúdo exclusivo na Twitch.",
+        "en":"Live streams and exclusive content on Twitch."
+   },
+   "link":"https://www.twitch.tv/furiatv",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Transmissões do Gaules",
+        "en":"Gaules' Streams"
+   },
+   "descriçao":{
+        "pt":"Assista às partidas da Furia com a narração de Gaules.",
+        "en":"Watch Furia's matches with commentary by Gaules."
+   },
+   "link":"https://www.twitch.tv/gaules",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Estatísticas de Mapas",
+        "en":"Map Statistics"
+   },
+   "descriçao":{
+        "pt":"Desempenho da Furia em cada mapa do jogo.",
+        "en":"Furia's performance on each game map."
+   },
+   "link":"https://www.hltv.org/stats/teams/maps/8297/furia",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"chengdu.png",
+   "nome":{
+        "pt":"IEM Chengdu 2025",
+        "en":"IEM Chengdu 2025"
+   },
+   "descriçao":{
+        "pt":"Campanha da Furia no título da IEM Chengdu 2025.",
+        "en":"Furia's campaign in the IEM Chengdu 2025 title run."
+   },
+   "link":"https://www.hltv.org/events/8041/iem-chengdu-2025",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"thunder-pick.png",
+   "nome":{
+        "pt":"Thunderpick World Championship 2025",
+        "en":"Thunderpick World Championship 2025"
+   },
+   "descriçao":{
+        "pt":"Conquista do campeonato mundial da Thunderpick.",
+        "en":"Winning the Thunderpick world championship."
+   },
+   "link":"https://www.hltv.org/events/8067/thunderpick-world-championship-2025",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"rivals.png",
+   "nome":{
+        "pt":"BLAST Rivals 2025 Season 2",
+        "en":"BLAST Rivals 2025 Season 2"
+   },
+   "descriçao":{
+        "pt":"Resultado da Furia no torneio da BLAST.",
+        "en":"Furia's result in the BLAST tournament."
+   },
+   "link":"https://www.hltv.org/events/7908/blast-rivals-2025-season-2",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+},
+{
+   "imagem":"Furia_Esports_logo.png",
+   "nome":{
+        "pt":"Loja Oficial",
+        "en":"Official Store"
+   },
+   "descriçao":{
+        "pt":"Compre uniformes e produtos oficiais da Furia.",
+        "en":"Buy official Furia jerseys and products."
+   },
+   "link":"https://shop.furia.gg/collections/cs",
+   "botaodolink":{
+        "pt":"clique aqui",
+        "en":"click here"
+   }
+}
+]

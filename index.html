@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title id="page-title">FURIA WIKI</title>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html" class="home-button"><img src="Furia_Esports_logo.png" alt="Logo da Furia" style="height: 40px; vertical-align: middle; margin-right: 10px;"><span id="wiki-title">FURIA WIKI</span></a></h1>
+        <div class="controls">
+            <input type="text" id="caixa-busca" placeholder="busca aqui">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+            <div class="language-selector">
+                <button onclick="changeLanguage('pt', this)" title="Português (Brasil)"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg" alt="Bandeira do Brasil"></button>
+                <button onclick="changeLanguage('en', this)" title="English (US)"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="Flag of the United States"></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="card-container">
+            <!-- Os cards serão inseridos aqui pelo script.js -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <li><a id="footer-link-1" href="https://www.instagram.com/furia.cs2/">furia instagram</a></li>
+            <li><a id="footer-link-2" href="https://www.hltv.org/valve-ranking/teams/2025/november/19?teamId=8297">ranking</a></li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
